@@ -1,0 +1,64 @@
+{
+  "settings": {
+    "currency_name": "золото",
+    "currency_emoji": "🪙",
+    "owner_id": 5932062044,
+    "admins": [],
+    "transfer_fee_percent": 0,
+    "transfer_min": 1,
+    "transfer_max": null
+  },
+  "users": {
+    "5932062044": {
+      "username": "qleverty2",
+      "balance": 9500,
+      "last_earn": {
+        "quick": 0,
+        "long": 0
+      },
+      "stats": {
+        "total_earned": 0,
+        "total_spent": 500,
+        "total_received": 10000
+      },
+      "banned": false
+    },
+    "7332399715": {
+      "username": "Rellkie",
+      "balance": 0,
+      "last_earn": {
+        "quick": 0,
+        "long": 0
+      },
+      "stats": {
+        "total_earned": 0,
+        "total_spent": 500,
+        "total_received": 500
+      },
+      "banned": false
+    }
+  },
+  "transactions": [
+    {
+      "from": null,
+      "to": 5932062044,
+      "amount": 10000,
+      "type": "mint",
+      "ts": 1779049767
+    },
+    {
+      "from": 5932062044,
+      "to": 7332399715,
+      "amount": 500,
+      "type": "transfer",
+      "ts": 1779050013
+    },
+    {
+      "from": 7332399715,
+      "to": null,
+      "amount": 500,
+      "type": "take",
+      "ts": 1779050197
+    }
+  ]
+}
